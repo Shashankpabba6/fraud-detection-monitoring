@@ -10,7 +10,7 @@ CATEGORICAL = ["merchant_category"]
 NUMERIC = [
     "log_amount", "amount_vs_card_median", "tx_count_1h", "tx_count_24h", "amount_sum_24h",
     "small_tx_count_1h", "secs_since_prev", "new_device", "device_cards_24h", "foreign", "online",
-    "hour", "card_tx_seen", "merchant_fraud_rate",
+    "hour", "merchant_fraud_rate",
 ]
 FEATURES = NUMERIC + CATEGORICAL
 
@@ -52,9 +52,10 @@ def build(tx: pd.DataFrame) -> pd.DataFrame:
     out["secs_since_prev"] = (df["ts"] - g["ts"].shift(1)).dt.total_seconds().fillna(30 * 86400)
     med = g["amount"].transform(lambda s: s.shift(1).expanding(min_periods=1).median())
     out["amount_vs_card_median"] = (df["amount"] / med).fillna(1.0)
-    out["card_tx_seen"] = g.cumcount()
-    # first time this card is seen on this device
-    out["new_device"] = (~df.duplicated(["card_id", "device_id"])).astype(int) * (out["card_tx_seen"] > 0)
+    # (no "transactions seen so far" feature: it only grows with time since the data starts,
+    #  so it's non-stationary and showed up as steadily rising score drift in monitoring)
+    # first time this card is seen on this device (a card's very first transaction doesn't count)
+    out["new_device"] = (~df.duplicated(["card_id", "device_id"])).astype(int) * (g.cumcount() > 0)
     out["foreign"] = (df["country"] != df["home_country"]).astype(int)
     out["online"] = df["online"].astype(int)
     out["hour"] = df["ts"].dt.hour

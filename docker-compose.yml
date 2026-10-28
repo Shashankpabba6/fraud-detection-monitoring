@@ -1,0 +1,14 @@
+x-app: &app
+  build: .
+  image: fraud-monitoring:latest
+  volumes:
+    - ./data:/app/data
+    - ./reports:/app/reports
+
+services:
+  train:
+    <<: *app
+  tests:
+    <<: *app
+    command: ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider"]
+    profiles: ["tools"]

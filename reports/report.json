@@ -1,0 +1,368 @@
+{
+  "alert_budget": 0.005,
+  "rows": {
+    "train": 123276,
+    "valid": 38398,
+    "prod": 334696,
+    "retrain": 249559
+  },
+  "validation": {
+    "logistic": {
+      "pr_auc": 0.8081467415932698,
+      "roc_auc": 0.9953271759549154,
+      "alert_rate": 0.005000260430230741,
+      "precision": 0.328125,
+      "recall": 0.9,
+      "amount_recall": 0.8982147823273017
+    },
+    "gbm": {
+      "pr_auc": 0.9469022113229774,
+      "roc_auc": 0.9998188567850435,
+      "alert_rate": 0.005000260430230741,
+      "precision": 0.359375,
+      "recall": 0.9857142857142858,
+      "amount_recall": 0.9958007498439553
+    }
+  },
+  "weekly": [
+    {
+      "week": "2026-02-23",
+      "transactions": 2743,
+      "fraud": 9,
+      "psi_score": 0.0014,
+      "psi_amount": 0.0038,
+      "psi_category": 0.001,
+      "alert_rate": 0.0077,
+      "precision": 0.4286,
+      "recall": 1.0,
+      "amount_recall": 1.0,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-03-02",
+      "transactions": 19189,
+      "fraud": 46,
+      "psi_score": 0.001,
+      "psi_amount": 0.0007,
+      "psi_category": 0.0012,
+      "alert_rate": 0.0057,
+      "precision": 0.4182,
+      "recall": 1.0,
+      "amount_recall": 1.0,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-03-09",
+      "transactions": 19139,
+      "fraud": 42,
+      "psi_score": 0.0009,
+      "psi_amount": 0.0007,
+      "psi_category": 0.0009,
+      "alert_rate": 0.0052,
+      "precision": 0.42,
+      "recall": 1.0,
+      "amount_recall": 1.0,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-03-16",
+      "transactions": 19305,
+      "fraud": 61,
+      "psi_score": 0.0009,
+      "psi_amount": 0.0006,
+      "psi_category": 0.0007,
+      "alert_rate": 0.0056,
+      "precision": 0.5596,
+      "recall": 1.0,
+      "amount_recall": 1.0,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-03-23",
+      "transactions": 19021,
+      "fraud": 51,
+      "psi_score": 0.0008,
+      "psi_amount": 0.0008,
+      "psi_category": 0.0004,
+      "alert_rate": 0.0053,
+      "precision": 0.505,
+      "recall": 1.0,
+      "amount_recall": 1.0,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-03-30",
+      "transactions": 19263,
+      "fraud": 70,
+      "psi_score": 0.0018,
+      "psi_amount": 0.001,
+      "psi_category": 0.0004,
+      "alert_rate": 0.0058,
+      "precision": 0.6216,
+      "recall": 0.9857,
+      "amount_recall": 0.9844,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-04-06",
+      "transactions": 19136,
+      "fraud": 37,
+      "psi_score": 0.0007,
+      "psi_amount": 0.0003,
+      "psi_category": 0.0004,
+      "alert_rate": 0.0052,
+      "precision": 0.3636,
+      "recall": 0.973,
+      "amount_recall": 0.9439,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-04-13",
+      "transactions": 19276,
+      "fraud": 76,
+      "psi_score": 0.0012,
+      "psi_amount": 0.0008,
+      "psi_category": 0.001,
+      "alert_rate": 0.0067,
+      "precision": 0.5659,
+      "recall": 0.9605,
+      "amount_recall": 0.9774,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-04-20",
+      "transactions": 19119,
+      "fraud": 50,
+      "psi_score": 0.0005,
+      "psi_amount": 0.0004,
+      "psi_category": 0.0007,
+      "alert_rate": 0.0062,
+      "precision": 0.4237,
+      "recall": 1.0,
+      "amount_recall": 1.0,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-04-27",
+      "transactions": 19266,
+      "fraud": 55,
+      "psi_score": 0.0008,
+      "psi_amount": 0.0006,
+      "psi_category": 0.0007,
+      "alert_rate": 0.0059,
+      "precision": 0.4071,
+      "recall": 0.8364,
+      "amount_recall": 0.8885,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-05-04",
+      "transactions": 19130,
+      "fraud": 68,
+      "psi_score": 0.0007,
+      "psi_amount": 0.0008,
+      "psi_category": 0.0004,
+      "alert_rate": 0.0045,
+      "precision": 0.3218,
+      "recall": 0.4118,
+      "amount_recall": 0.7657,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-05-11",
+      "transactions": 19158,
+      "fraud": 66,
+      "psi_score": 0.0009,
+      "psi_amount": 0.0002,
+      "psi_category": 0.0004,
+      "alert_rate": 0.0045,
+      "precision": 0.3678,
+      "recall": 0.4848,
+      "amount_recall": 0.8354,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-05-18",
+      "transactions": 19163,
+      "fraud": 91,
+      "psi_score": 0.0004,
+      "psi_amount": 0.001,
+      "psi_category": 0.0002,
+      "alert_rate": 0.0062,
+      "precision": 0.4492,
+      "recall": 0.5824,
+      "amount_recall": 0.8517,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-05-25",
+      "transactions": 19362,
+      "fraud": 89,
+      "psi_score": 0.0006,
+      "psi_amount": 0.0011,
+      "psi_category": 0.0008,
+      "alert_rate": 0.0057,
+      "precision": 0.4545,
+      "recall": 0.5618,
+      "amount_recall": 0.8252,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-06-01",
+      "transactions": 19246,
+      "fraud": 103,
+      "psi_score": 0.0007,
+      "psi_amount": 0.001,
+      "psi_category": 0.0007,
+      "alert_rate": 0.0062,
+      "precision": 0.5,
+      "recall": 0.5825,
+      "amount_recall": 0.8127,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-06-08",
+      "transactions": 19410,
+      "fraud": 94,
+      "psi_score": 0.0006,
+      "psi_amount": 0.001,
+      "psi_category": 0.0005,
+      "alert_rate": 0.0054,
+      "precision": 0.4,
+      "recall": 0.4468,
+      "amount_recall": 0.7223,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-06-15",
+      "transactions": 19054,
+      "fraud": 95,
+      "psi_score": 0.0008,
+      "psi_amount": 0.001,
+      "psi_category": 0.0003,
+      "alert_rate": 0.0072,
+      "precision": 0.4672,
+      "recall": 0.6737,
+      "amount_recall": 0.8202,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-06-22",
+      "transactions": 19297,
+      "fraud": 53,
+      "psi_score": 0.0002,
+      "psi_amount": 0.0008,
+      "psi_category": 0.0006,
+      "alert_rate": 0.0046,
+      "precision": 0.1573,
+      "recall": 0.2642,
+      "amount_recall": 0.7223,
+      "labels_known_share": 0.0
+    },
+    {
+      "week": "2026-06-29",
+      "transactions": 5419,
+      "fraud": 12,
+      "psi_score": 0.0009,
+      "psi_amount": 0.0016,
+      "psi_category": 0.0014,
+      "alert_rate": 0.0031,
+      "precision": 0.0588,
+      "recall": 0.0833,
+      "amount_recall": 0.3334,
+      "labels_known_share": 0.0
+    }
+  ],
+  "observed_recall": [
+    {
+      "report_date": "2026-04-20",
+      "known_frauds": 11,
+      "observed_recall": 1.0
+    },
+    {
+      "report_date": "2026-04-27",
+      "known_frauds": 12,
+      "observed_recall": 1.0
+    },
+    {
+      "report_date": "2026-05-11",
+      "known_frauds": 11,
+      "observed_recall": 1.0
+    },
+    {
+      "report_date": "2026-06-01",
+      "known_frauds": 10,
+      "observed_recall": 0.4
+    },
+    {
+      "report_date": "2026-06-08",
+      "known_frauds": 15,
+      "observed_recall": 0.3333
+    },
+    {
+      "report_date": "2026-06-15",
+      "known_frauds": 17,
+      "observed_recall": 0.7647
+    },
+    {
+      "report_date": "2026-06-22",
+      "known_frauds": 17,
+      "observed_recall": 0.5294
+    }
+  ],
+  "first_detectable": "2026-06-01",
+  "june_v1": {
+    "alert_rate": 0.005677820105306578,
+    "precision": 0.38675213675213677,
+    "recall": 0.5070028011204482,
+    "amount_recall": 0.7644724183840248
+  },
+  "june_v2": {
+    "alert_rate": 0.003494043141727125,
+    "precision": 0.7847222222222222,
+    "recall": 0.6330532212885154,
+    "amount_recall": 0.8004115239594032
+  },
+  "june_recall_by_pattern": [
+    {
+      "pattern": "account_takeover",
+      "v1_recall": 1.0,
+      "v2_recall": 1.0,
+      "n": 27.0
+    },
+    {
+      "pattern": "card_testing",
+      "v1_recall": 1.0,
+      "v2_recall": 0.99,
+      "n": 104.0
+    },
+    {
+      "pattern": "compromised_merchant",
+      "v1_recall": 0.941,
+      "v2_recall": 0.824,
+      "n": 51.0
+    },
+    {
+      "pattern": "digital_goods_new",
+      "v1_recall": 0.011,
+      "v2_recall": 0.309,
+      "n": 175.0
+    }
+  ],
+  "importance": {
+    "new_device": 0.4248,
+    "log_amount": 0.4187,
+    "foreign": 0.1502,
+    "amount_vs_card_median": 0.1032,
+    "merchant_category": 0.0275,
+    "small_tx_count_1h": 0.0253,
+    "secs_since_prev": 0.014,
+    "hour": 0.009,
+    "tx_count_24h": 0.0086,
+    "online": 0.0064,
+    "amount_sum_24h": 0.0012,
+    "device_cards_24h": 0.0001,
+    "merchant_fraud_rate": 0.0,
+    "tx_count_1h": -0.0008
+  }
+}
